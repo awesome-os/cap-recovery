@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.awesome-os.cap-recovery",
+  "name": "Awesome-OS Recovery & Secure Boot Capability",
+  "version": "0.0.0-t0706ebf2.34a8d8fd.a3cdc931.0",
+  "license": "Apache-2.0",
+  "author": "awesome-os",
+  "description": "Crash bundle diagnostics, UEFI Secure Boot PK/KEK/db enrollment & signing planner, OCI-CAS SHA-256 integrity verifier, and emergency boot rollback capability.",
+  "kinds": [
+    "bootloader",
+    "service"
+  ],
+  "isolation": "section",
+  "osCaps": [
+    "PROACTOR_NATIVE_IO",
+    "OUTPUTS"
+  ],
+  "provides": [
+    "recovery.inspectCrash",
+    "recovery.planSecureBoot",
+    "recovery.verifyCas",
+    "recovery.rollbackBoot"
+  ],
+  "requires": [],
+  "entryPoints": {
+    "main": "src/index.mts",
+    "capability": "src/capability.mts"
+  },
+  "prebuilt": "prebuilt/manifest",
+  "triplet": {
+    "abi": "0706ebf2",
+    "signature": "34a8d8fd",
+    "impl": "a3cdc931"
+  }
+}

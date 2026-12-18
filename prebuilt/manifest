@@ -1,0 +1,12 @@
+# Release OCI layers for awesome-os/cap-recovery (data-only, SHA-256 pinned)
+# Auto-maintained via SemVer-Triplet Algebra: 0.0.0-t0706ebf2.34a8d8fd.a3cdc931.0
+abi=0706ebf2
+signature=34a8d8fd
+impl=a3cdc931
+version=0.0.0-t0706ebf2.34a8d8fd.a3cdc931.0
+release=https://github.com/awesome-os/cap-recovery/releases/download/v0.0.0-t0706ebf2.34a8d8fd.a3cdc931.0
+source_commit=0000000000000000000000000000000000000000
+win32_x86_64=ba959d6c36f5c6f35fb1d3c6e9e5ca6b4aa72ec0d0da6aad82b06e82a01fabb4
+linux_x86_64=ba959d6c36f5c6f35fb1d3c6e9e5ca6b4aa72ec0d0da6aad82b06e82a01fabb4
+linux_aarch64=ba959d6c36f5c6f35fb1d3c6e9e5ca6b4aa72ec0d0da6aad82b06e82a01fabb4
+darwin_arm64=ba959d6c36f5c6f35fb1d3c6e9e5ca6b4aa72ec0d0da6aad82b06e82a01fabb4

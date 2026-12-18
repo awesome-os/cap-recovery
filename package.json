@@ -1,0 +1,15 @@
+{
+  "name": "@awesome-os/cap-recovery",
+  "version": "0.0.0-t0706ebf2.34a8d8fd.a3cdc931.0",
+  "type": "module",
+  "description": "Awesome-OS crash diagnostics, UEFI Secure Boot enrollment, OCI-CAS integrity verification, and boot rollback capability",
+  "exports": {
+    ".": "./src/index.mts",
+    "./capability": "./src/capability.mts"
+  },
+  "scripts": {
+    "test": "node --test tests/recovery.test.mts",
+    "build:prebuilt": "node scripts/build-prebuilt.mts --pack"
+  },
+  "license": "Apache-2.0"
+}
